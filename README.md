@@ -2,6 +2,17 @@
 
 **MySaidi** is a personal AI productivity assistant — a full-stack web app combining a FastAPI backend with a vanilla-JS frontend served by the same process. Saidi (Swahili for *helper*) is an AI chat agent powered by Groq's LLM that helps you plan your day, manage tasks and events, and track habits — all through natural conversation.
 
+<!-- model-card:start -->
+> **Model card · A-02** · [see it on my portfolio](https://calvin-gacheru.github.io/MyPortfolio/#work)
+>
+> | | |
+> |---|---|
+> | **Task** | Plan a day, manage tasks and calendar, and track habits without juggling apps. |
+> | **Method** | A LangGraph agent on Groq parses intent from natural conversation and edits the user's schedule directly. FastAPI + PostgreSQL behind an installable PWA with JWT auth. |
+> | **Result** | A secure, installable PWA: plan your day by talking to it. |
+> | **Limits** | Not yet measured with outside users; intent parsing is only as reliable as the LLM behind it. |
+<!-- model-card:end -->
+
 ---
 
 ## Table of Contents
